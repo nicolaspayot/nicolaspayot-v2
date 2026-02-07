@@ -10,6 +10,7 @@ import {
 
 import SocialLink from "./components/SocialLink";
 import ThemeToggle from "./components/ThemeToggle";
+import TypingAnimation from "./components/TypingAnimation";
 
 export default function Home() {
   return (
@@ -21,7 +22,7 @@ export default function Home() {
         </h1>
         <div className="mb-12">
           <p className="text-xl text-gray-600 dark:text-gray-300 mb-3">
-            Frontend Enthusiast
+            Product Enthusiast
           </p>
           <p className="text-xl text-gray-600 dark:text-gray-300 h-6">
             Senior Software Engineer @&nbsp;
